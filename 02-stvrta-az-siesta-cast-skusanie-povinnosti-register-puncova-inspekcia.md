@@ -92,7 +92,7 @@ Paragraf 31 otvára piatu časť o povinnostiach výrobcov a obchodníkov. **Ods
 
 **Odsek 3** ukladá oznámiť zmeny a doplnky údajov a skončenie činnosti do 15 dní od ich vzniku. **Odsek 4** rozširuje povinnosti podľa odsekov 1 až 3 primerane aj na osoby predávajúce tovar, ktorý je výsledkom ich tvorivej činnosti chránenej autorským zákonom (poznámka [4]) – teda na autorov, ktorí nemusia mať živnostenské oprávnenie, ale sú výrobcami podľa § 2 ods. 10 písm. a). **Odsek 5** vzťahuje povinnosti podľa odsekov 2 a 3 primerane aj na zahraničných podnikateľov obchodujúcich s tovarom na území Slovenskej republiky.
 
-Nesplnenie povinností podľa § 31 je správnym deliktom podľa § 41 ods. 1 písm. a) s pokutou od 20 do 25 000 eur. Prechodné ustanovenie § 51 ods. 4 ukladalo doplniť údaje do 31. augusta 2013.
+Nesplnenie povinností podľa § 31 je správnym deliktom podľa § 41 ods. 1 písm. a) s pokutou od 20 do 25 000 eur. Prechodné ustanovenie § 51 ods. 4 vyžadovalo doplnenie údajov do 31. augusta 2013.
 
 Príklad: Obchodník so šperkami plánuje na víkend výkupnú akciu v kultúrnom dome v inom meste. Najneskôr tri dni pred akciou ju musí písomne oznámiť úradu; ak tak neurobí, dopúšťa sa správneho deliktu podľa § 41 ods. 1 písm. a).
 
